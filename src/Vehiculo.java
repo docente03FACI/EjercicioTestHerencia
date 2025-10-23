@@ -1,3 +1,4 @@
+//Actualización en la clase Vehículo para el primer commit
 public class Vehiculo {
     private int id_vehiculo;//Atributos de la clase Vehiculo
     private String marca;
